@@ -54,16 +54,3 @@ Links each order with the items purchased.
 | `order_id` |
 | `item_id` |
 
-### Relationships
-
-
-```text
-Orders
-   |
-   | order_id
-   |
-Order_Details
-   |
-   | item_id
-   |
-Menu_Items
